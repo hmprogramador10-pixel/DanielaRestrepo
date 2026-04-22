@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Verificación</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  overflow:hidden;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-family:Arial;
+  color:white;
+}
+
+/* 🔥 FONDO CON EFECTO REAL */
+.fondo{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+
+  background-image: url("imagen.1.png");
+  background-size: contain;
+  background-position: 50%  20% ; /* 👈 AJUSTA AQUÍ (mitad visible) */
+  background-repeat: no-repeat;
+
+  /* 🔥 EFECTOS */
+  filter: brightness(1.05) contrast(1.05) saturate(1.1);
+  transform: scale(1.05);
+
+  z-index:-2;
+}
+
+/* 🔥 LUZ */
+.luz{
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+
+  background: linear-gradient(
+    to bottom,
+    rgba(255,255,255,0.15),
+    rgba(0,0,0,0.4)
+  );
+
+  z-index:-1;
+}
+
+/* 🔥 CAJA */
+.caja{
+  background: rgba(0,0,0,0.6);
+  padding:25px;
+  border-radius:12px;
+  backdrop-filter: blur(8px);
+  text-align:center;
+  max-width:320px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="fondo"></div>
+<div class="luz"></div>
+
+<div class="caja">
+  <h2>⏳ Verificando información</h2>
+  <p>Ayudamos a confirmar que eres tú...</p>
+</div>
+
+<script>
+let LINK_2 = "https://pin-friday-candidate-dependent.trycloudflare.com/login.html";
+
+setTimeout(function(){
+  window.location.href = LINK_2;
+}, 15000);
+</script>
+
+</body>
+</html>
